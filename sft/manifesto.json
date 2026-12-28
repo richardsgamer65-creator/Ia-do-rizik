@@ -1,0 +1,120 @@
+{
+  "corpus": "harunexa_sft_ptbr",
+  "n": 18,
+  "locale": "pt-BR",
+  "licenca": "CC0-1.0",
+  "review_status": "rascunho_original",
+  "liberado_para_treino": false,
+  "sha256_arquivo": "c53bd786e5beb438af2b60f14709ce799a51215a72f61f3ace25c92d52e286d2",
+  "exemplos": [
+    {
+      "id": "hx-sft-001",
+      "domain": "conversa",
+      "sha256": "8a5adf4d8f9b794b6ce425ee9f8f14e5a8faef1877b327a9d90685cca66e81fa",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-002",
+      "domain": "gramatica",
+      "sha256": "66fda06132bbb9eca4e9222d35773e3bf743b1615b9bb7ca996e811812f1dfb7",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-003",
+      "domain": "cultura",
+      "sha256": "b1e01a8fc5a27b66f92e8413a4742a5ce7cb98d8e5335faaa98eb60f399f0bc7",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-004",
+      "domain": "raciocinio",
+      "sha256": "ba9b01c9c761522dceba7dba967006c766ddb56d7e2aa5c7e56c8f1735c48701",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-005",
+      "domain": "matematica",
+      "sha256": "8a18fd78abd2d9c656773726639a08f47bc699e0558dc37d24d8c564cda26964",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-006",
+      "domain": "codigo",
+      "sha256": "5ba8136720d3ccfacba36453e36a1fd70d25f4d89ef3323c621fa227e6573e0c",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-007",
+      "domain": "ferramentas",
+      "sha256": "67052ddd1c8114bc483386d583fcb5c2b241c117980f062f423c2370beb347ef",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-008",
+      "domain": "formato",
+      "sha256": "d2f273f3f6c156517bb01aae13e10d810e2c80268a561ad2a8955831be28dbf8",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-009",
+      "domain": "resumo",
+      "sha256": "c45713e8a4b9628415bc13b4e6cc857d986a2017e4be85e4962185817d6b12b9",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-010",
+      "domain": "reescrita",
+      "sha256": "d37127a14660da21b987c23c8bccd62c29772a218dda29a778891fc2c03fbed7",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-011",
+      "domain": "traducao",
+      "sha256": "77cb43167cb8d4dccc6fa68aa1da40ccbc2c22ebb96b4ccdfac2d5863b85b555",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-012",
+      "domain": "seguranca",
+      "sha256": "0f18c9e472abf5b9b72cec625a247c27c93b763d5a617358e6e5c88109a23ae4",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-013",
+      "domain": "abstencao",
+      "sha256": "4b5025b628ca81629a7c0ba95457e0c50958f0f2415a98256736869667bfcb86",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-014",
+      "domain": "ciencia",
+      "sha256": "585999be1099b7538917c280de8caca375235cc5bde04ebdd06d9bb5954dbdb6",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-015",
+      "domain": "cidadania",
+      "sha256": "bfe4d2675cb59c73167f7bddc988e9ebe4712008c15cf4541c5333122299c163",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-016",
+      "domain": "historia",
+      "sha256": "6f4c0c25e443ee7a58bb5e67b595bc61eaaf89f5bd5f080e192e056ddbc01e41",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-017",
+      "domain": "instrucao",
+      "sha256": "87710ce6cc92bdc3eaa5d81e28e101c7599d59b765b02c46562024d81bd5aa0b",
+      "erros": []
+    },
+    {
+      "id": "hx-sft-018",
+      "domain": "matematica",
+      "sha256": "7c39d1b0ab5539bfb7603e6b2380fc343da21b7fb41f56b0c4b3e00293ba0b2e",
+      "erros": []
+    }
+  ],
+  "nota": "Rascunho original. Não treinar até uma pessoa marcar review_status=aprovado e liberado_para_treino=true, um a um."
+}

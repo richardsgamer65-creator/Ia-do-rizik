@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "treino": 18,
+  "eixos": {
+    "conversa": 1,
+    "gramatica": 1,
+    "cultura": 1,
+    "raciocinio": 1,
+    "matematica": 2,
+    "codigo": 1,
+    "ferramentas": 1,
+    "formato": 1,
+    "resumo": 1,
+    "reescrita": 1,
+    "traducao": 1,
+    "seguranca": 1,
+    "abstencao": 1,
+    "ciencia": 1,
+    "cidadania": 1,
+    "historia": 1,
+    "instrucao": 1
+  },
+  "prova": 8,
+  "lixo_recusado": [
+    "locale não é pt-BR",
+    "licença não aceita no rascunho: cc-by-nc-4.0",
+    "fonte não é original",
+    "rascunho não pode estar liberado para treino",
+    "aprovação humana não pode ser automática",
+    "pouco português"
+  ],
+  "candidatos_revisar": [
+    "gigaverbo-v3-sft",
+    "gigaverbo-v2-sft"
+  ],
+  "candidatos_rejeitados": [
+    "canarim-instruct",
+    "carolina",
+    "gigaverbo-pretreino"
+  ],
+  "melhor_adaptado_pt": {
+    "id": "tucano3-35b-a3b",
+    "instruct": 77.6,
+    "think": 79.7,
+    "uso": "referencia, não é o cérebro"
+  },
+  "teto_bateria": {
+    "id": "qwen3.6-35b-a3b",
+    "instruct": 81.3,
+    "think": 88.7
+  },
+  "amostras_gigaverbo_v3": {
+    "n": 4,
+    "media": 4.0,
+    "pedidos_com_cara_de_traducao": 1,
+    "detalhe": [
+      {
+        "config": "general-no-reasoning",
+        "task_type": "general",
+        "densidade_pt": 0.306,
+        "marcas_ptbr": 0,
+        "marcas_ptpt": 0,
+        "pedido_soa_traduzido": false,
+        "nota_0_a_5": 4,
+        "liberado_para_treino": false
+      },
+      {
+        "config": "math-no-reasoning",
+        "task_type": "math",
+        "densidade_pt": 0.229,
+        "marcas_ptbr": 0,
+        "marcas_ptpt": 0,
+        "pedido_soa_traduzido": false,
+        "nota_0_a_5": 4,
+        "liberado_para_treino": false
+      },
+      {
+        "config": "tool_call-no-reasoning",
+        "task_type": "tool_call",
+        "densidade_pt": 0.167,
+        "marcas_ptbr": 2,
+        "marcas_ptpt": 0,
+        "pedido_soa_traduzido": false,
+        "nota_0_a_5": 5,
+        "liberado_para_treino": false
+      },
+      {
+        "config": "translation-no-reasoning",
+        "task_type": "translation",
+        "densidade_pt": 0.206,
+        "marcas_ptbr": 0,
+        "marcas_ptpt": 0,
+        "pedido_soa_traduzido": true,
+        "nota_0_a_5": 3,
+        "liberado_para_treino": false
+      }
+    ],
+    "decisao": "revisar, não treinar"
+  },
+  "falhas": []
+}

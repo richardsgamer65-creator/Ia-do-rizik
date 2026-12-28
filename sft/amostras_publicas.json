@@ -1,0 +1,31 @@
+{
+  "nota": "Trechos curtos lidos em 2026-12-27 no visualizador público do Hugging Face, só para o teste linguístico. Não são dados de treino, não passaram no gate e não devem ser copiados para o corpus.",
+  "fonte": "https://huggingface.co/datasets/Polygl0t/gigaverbo-v3-sft",
+  "licenca_declarada": "apache-2.0",
+  "amostras": [
+    {
+      "config": "general-no-reasoning",
+      "task_type": "general",
+      "user": "Resuma o poema 'The Road Not Taken' em duas frases.",
+      "assistant": "O poema \"The Road Not Taken\" de Robert Frost narra a escolha de um viajante entre dois caminhos em uma floresta, simbolizando as decisões da vida."
+    },
+    {
+      "config": "math-no-reasoning",
+      "task_type": "math",
+      "user": "Carter cultivou 9 plantas com 3 pacotes de sementes. Quantos pacotes de sementes adicionais Carter precisa para ter um total de 12 plantas em seu quintal?",
+      "assistant": "Carter precisa de 1 pacote adicional de sementes. 3 pacotes dão 9 plantas, logo 3 plantas por pacote, e faltam 3 plantas."
+    },
+    {
+      "config": "tool_call-no-reasoning",
+      "task_type": "tool_call",
+      "user": "Quando necessário, você pode chamar funções. Obtenha as manchetes. Categoria implícita no exemplo: esportes.",
+      "assistant": "<tool_call> {\"name\": \"get_news\", \"arguments\": {\"category\": \"esportes\"}} </tool_call>"
+    },
+    {
+      "config": "translation-no-reasoning",
+      "task_type": "translation",
+      "user": "Oculocutaneous albinism occurs in the general frequency of 1 in 15,000 in all racial groups.",
+      "assistant": "O albinismo oculocutâneo ocorre com uma frequência geral de 1 em 15.000 em todos os grupos raciais."
+    }
+  ]
+}
